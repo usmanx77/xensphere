@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zxx">
+<html lang="en">
 
 <head>
 
@@ -7,12 +7,23 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-    <meta name="keywords" content="HTML5 Template Xensphere Multi-Purpose themeforest">
-    <meta name="description" content="Xensphere - Multi-Purpose HTML5 Template">
-    <meta name="author" content="">
+    <meta name="keywords" content="digital agency, web design, branding, web development, digital marketing">
+    <meta name="description" content="XenSphere - Leading creative digital agency focused on branding, UI/UX design, web development, and digital marketing solutions.">
+    <meta name="author" content="XenSphere">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="XenSphere - Creative Digital Agency">
+    <meta property="og:description" content="XenSphere - Leading creative digital agency focused on branding, UI/UX design, web development, and digital marketing solutions.">
+    <meta property="og:image" content="assets/imgs/logo-light.svg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="XenSphere - Creative Digital Agency">
+    <meta property="twitter:description" content="XenSphere - Leading creative digital agency focused on branding, UI/UX design, web development, and digital marketing solutions.">
 
     <!-- Title  -->
-    <title>Xensphere</title>
+    <title>XenSphere - Creative Digital Agency | Branding, Web Design & Development</title>
 
     <!-- favicon icon -->
     <link rel="shortcut icon" href="assets/imgs/favicon.ico">
@@ -21,6 +32,8 @@
     <link rel="favicon" sizes="32x32" href="assets/imgs/favicon-32x32.png">
 
     <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css?family=Inter:100,200,300,400,500,600,700,800,900&amp;display=swap"
         rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Boldonse&amp;display=swap" rel="stylesheet">
@@ -30,29 +43,48 @@
 
     <!-- Core Style Css -->
     <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Component Styles -->
+    <link rel="stylesheet" href="assets/css/components.css">
 
     <style>
-        /* Footer responsive tweaks */
-        .footer-split { padding-right: 30px; }
-        .footer-split-right { padding-left: 20px; }
-        .footer-cta { display: flex; align-items: center; gap: 12px; }
+        /* Hero company name styling improvements */
+        .hero-style1 .lg-text {
+            margin-bottom: 0;
+            display: flex;
+            align-items: center;
+        }
+        .hero-style1 .lg-text h1 {
+            font-size: clamp(64px, 11vw, 160px) !important;
+            font-weight: 700 !important;
+            text-transform: none !important;
+            letter-spacing: 0.02em !important;
+            line-height: 0.92 !important;
+            color: #ffffff !important;
+            font-family: 'Inter', sans-serif;
+            text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+            white-space: nowrap !important;
+            word-break: keep-all !important;
+            margin: 0;
+            padding: 0;
+        }
+        @media (min-width: 992px) {
+            .hero-style1 .row.align-items-end {
+                align-items: center !important;
+            }
+        }
 
         @media (max-width: 991.98px) {
-            .footer-split,
-            .footer-split-right {
-                padding-left: 0;
-                padding-right: 0;
-                margin-top: 20px;
-            }
-            .footer-cta {
-                justify-content: flex-start;
-                align-items: flex-start;
-                gap: 8px;
+            .hero-style1 .lg-text h1 {
+                font-size: clamp(48px, 9vw, 100px) !important;
+                white-space: nowrap !important;
             }
         }
         @media (max-width: 575.98px) {
-            .footer-cta .text { white-space: nowrap; }
-            .footer-cta a.butn { padding: 10px 16px; }
+            .hero-style1 .lg-text h1 {
+                font-size: clamp(40px, 8vw, 72px) !important;
+                white-space: nowrap !important;
+            }
         }
     </style>
 
@@ -107,8 +139,8 @@
         <div class="container o-hidden">
 
             <!-- Logo -->
-            <a class="logo w-100px" href="#">
-                <img src="assets/imgs/ui-logo-light.svg" alt="logo">
+            <a class="logo w-100px" href="index.html">
+                <img src="assets/imgs/ui-logo-light.svg" alt="XenSphere logo">
             </a>
 
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
@@ -130,16 +162,8 @@
                             <li><a class="dropdown-item" href="pricing.html">Pricing</a></li>
                         </ul>
                     </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button"
-                            aria-haspopup="true" aria-expanded="false"><span class="rolling-text">Portfolio</span></a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="work-grid2.html">Grid 2 columns</a></li>
-                            <li><a class="dropdown-item" href="work-grid3.html">Grid 3 columns</a></li>
-                            <li><a class="dropdown-item" href="work-masonry.html">Masonry</a></li>
-                            <li><a class="dropdown-item" href="work-masonry3.html">Masonry 3</a></li>
-                            <li><a class="dropdown-item" href="project-details.html">Project Details</a></li>
-                        </ul>
+                    <li class="nav-item">
+                        <a class="nav-link" href="work-grid2.html"><span><span class="rolling-text">Portfolio</span></span></a>
                     </li>
 
                     <li class="nav-item">
@@ -187,20 +211,18 @@
                         <div class="row justify-content-between align-items-center">
                             <div class="col-lg-6">
                                 <div class="caption md-mb30">
-                                    <h1 class="fs-80 fw-600">We are a <span class="play-text d-inline">creative <br>
+                                    <h1 class="fs-80 fw-600">We transform <span class="play-text d-inline">ideas into <br>
                                             digital</span>
-                                        agency.</h1>
+                                        excellence.</h1>
                                 </div>
                             </div>
                             <div class="col-lg-5">
                                 <div class="text d-flex align-items-center">
                                     <div class="w-160px mr-30px md-hide">
-                                        <img src="assets/imgs/arrow.svg" alt="">
+                                        <img src="assets/imgs/arrow.svg" alt="Arrow icon">
                                     </div>
                                     <div>
-                                        <p>We’re a leading digital product agency focused on branding, UI/UX design,
-                                            mobile,
-                                            and web development.</p>
+                                        <p>XenSphere is a leading creative digital agency based in Lahore, Pakistan. We specialize in branding, UI/UX design, web development, and digital marketing solutions that drive business growth.</p>
                                     </div>
                                 </div>
                             </div>
@@ -208,34 +230,34 @@
                         <div class="row align-items-end mt-80px">
                             <div class="col-lg-8">
                                 <div class="lg-text md-hide">
-                                    <h1>Xensphere</h1>
+                                    <h1>XenSphere</h1>
                                 </div>
                             </div>
                             <div class="col-lg-4">
                                 <div class="d-lg-flex d-none justify-content-end wrapper-imgs">
                                     <div class="fit-img">
-                                        <img src="assets/imgs/works/1/1.webp" alt="">
+                                        <img src="assets/imgs/works/1/1.webp" alt="Unerio Residential project">
                                         <div class="info">
                                             <h6 class="fw-600">Unerio Residential</h6>
                                             <span class="text-uppercase mt-5px fs-14 opacity-7">Branding</span>
                                         </div>
                                     </div>
                                     <div class="fit-img">
-                                        <img src="assets/imgs/works/1/2.webp" alt="">
+                                        <img src="assets/imgs/works/1/2.webp" alt="Jorger Clarkson project">
                                         <div class="info">
                                             <h6 class="fw-600">Jorger Clarkson</h6>
                                             <span class="text-uppercase mt-5px fs-14 opacity-7">Digital</span>
                                         </div>
                                     </div>
                                     <div class="fit-img">
-                                        <img src="assets/imgs/works/1/3.webp" alt="">
+                                        <img src="assets/imgs/works/1/3.webp" alt="Festonax Card project">
                                         <div class="info">
                                             <h6 class="fw-600">Festonax Card</h6>
                                             <span class="text-uppercase mt-5px fs-14 opacity-7">Web Design</span>
                                         </div>
                                     </div>
                                     <div class="fit-img">
-                                        <img src="assets/imgs/works/1/4.webp" alt="">
+                                        <img src="assets/imgs/works/1/4.webp" alt="Jimmy Fermin project">
                                         <div class="info">
                                             <h6 class="fw-600">Jimmy Fermin</h6>
                                             <span class="text-uppercase mt-5px fs-14 opacity-7">Development</span>
@@ -249,7 +271,7 @@
                                 <div class="col-lg-3 col-md-6">
                                     <div class="item md-mb30">
                                         <div class="fit-img">
-                                            <img src="assets/imgs/works/1/1.webp" alt="">
+                                            <img src="assets/imgs/works/1/1.webp" alt="Unerio Residential project">
                                             <div class="info">
                                                 <h6 class="fw-600">Unerio Residential</h6>
                                                 <span class="text-uppercase mt-5px fs-14 opacity-7">Branding</span>
@@ -260,7 +282,7 @@
                                 <div class="col-lg-3 col-md-6">
                                     <div class="item md-mb30">
                                         <div class="fit-img">
-                                            <img src="assets/imgs/works/1/2.webp" alt="">
+                                            <img src="assets/imgs/works/1/2.webp" alt="Jorger Clarkson project">
                                             <div class="info">
                                                 <h6 class="fw-600">Jorger Clarkson</h6>
                                                 <span class="text-uppercase mt-5px fs-14 opacity-7">Digital</span>
@@ -271,7 +293,7 @@
                                 <div class="col-lg-3 col-md-6">
                                     <div class="item sm-mb30">
                                         <div class="fit-img">
-                                            <img src="assets/imgs/works/1/3.webp" alt="">
+                                            <img src="assets/imgs/works/1/3.webp" alt="Festonax Card project">
                                             <div class="info">
                                                 <h6 class="fw-600">Festonax Card</h6>
                                                 <span class="text-uppercase mt-5px fs-14 opacity-7">Web Design</span>
@@ -282,7 +304,7 @@
                                 <div class="col-lg-3 col-md-6">
                                     <div class="item">
                                         <div class="fit-img">
-                                            <img src="assets/imgs/works/1/4.webp" alt="">
+                                            <img src="assets/imgs/works/1/4.webp" alt="Jimmy Fermin project">
                                             <div class="info">
                                                 <h6 class="fw-600">Jimmy Fermin</h6>
                                                 <span class="text-uppercase mt-5px fs-14 opacity-7">Development</span>
@@ -306,8 +328,7 @@
                         <div class="row justify-content-center">
                             <div class="col-lg-8">
                                 <div class="sec-head text-align-center mb-80px">
-                                    <h2>Let’s Make <span class="opacity-7 d-inline">Something <br> Extraordinary</span>
-                                        Together</h2>
+                                    <h2>Our <span class="opacity-7 d-inline">Services & <br> Solutions</span></h2>
                                 </div>
                             </div>
                         </div>
@@ -325,7 +346,7 @@
                                 </div>
                                 <div class="col-lg-4">
                                     <div class="img fit-img md-mb30">
-                                        <img src="assets/imgs/serv/1.jpg" alt="">
+                                        <img src="assets/imgs/serv/1.jpg" alt="Branding services">
                                     </div>
                                 </div>
                                 <div class="col-lg-3 offset-lg-1">
@@ -346,26 +367,25 @@
                                 <div class="col-lg-4">
                                     <div class="title md-mb30">
                                         <span class="fs-14 opacity-7 mb-15px">02</span>
-                                        <h2>Branding</h2>
+                                        <h2>Web Development</h2>
                                         <div class="mt-20px pr-30px">
-                                            <p>We create branding that tells your story with clarity, consistency, and
-                                                emotional impact.</p>
+                                            <p>We build responsive, high-performance websites and web applications that deliver exceptional user experiences.</p>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="col-lg-4">
                                     <div class="img fit-img md-mb30">
-                                        <img src="assets/imgs/serv/2.jpg" alt="">
+                                        <img src="assets/imgs/serv/2.jpg" alt="Web development services">
                                     </div>
                                 </div>
                                 <div class="col-lg-3 offset-lg-1">
                                     <div>
                                         <ul>
-                                            <li>Creative Direction</li>
-                                            <li>UX Research</li>
-                                            <li>Usability Testing</li>
-                                            <li>Wireframing</li>
-                                            <li>Prototyping</li>
+                                            <li>Frontend Development</li>
+                                            <li>Backend Development</li>
+                                            <li>E-commerce Solutions</li>
+                                            <li>API Integration</li>
+                                            <li>Performance Optimization</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -376,26 +396,25 @@
                                 <div class="col-lg-4">
                                     <div class="title md-mb30">
                                         <span class="fs-14 opacity-7 mb-15px">03</span>
-                                        <h2>Branding</h2>
+                                        <h2>Digital Marketing</h2>
                                         <div class="mt-20px pr-30px">
-                                            <p>We create branding that tells your story with clarity, consistency, and
-                                                emotional impact.</p>
+                                            <p>We help you reach your target audience and grow your business through strategic digital marketing campaigns.</p>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="col-lg-4">
                                     <div class="img fit-img md-mb30">
-                                        <img src="assets/imgs/serv/3.jpg" alt="">
+                                        <img src="assets/imgs/serv/3.jpg" alt="Digital marketing services">
                                     </div>
                                 </div>
                                 <div class="col-lg-3 offset-lg-1">
                                     <div>
                                         <ul>
-                                            <li>Creative Direction</li>
-                                            <li>UX Research</li>
-                                            <li>Usability Testing</li>
-                                            <li>Wireframing</li>
-                                            <li>Prototyping</li>
+                                            <li>SEO Optimization</li>
+                                            <li>Social Media Marketing</li>
+                                            <li>Content Strategy</li>
+                                            <li>Email Marketing</li>
+                                            <li>Analytics & Reporting</li>
                                         </ul>
                                     </div>
                                 </div>
@@ -421,10 +440,10 @@
                             <div class="col-lg-5">
                                 <div class="qoute-icon md-mb50">
                                     <div class="text">
-                                        <img src="assets/imgs/testim/Vector_Cricle_Text.svg" alt="">
+                                        <img src="assets/imgs/testim/Vector_Cricle_Text.svg" alt="Testimonial decorative circle">
                                     </div>
                                     <div class="icon">
-                                        <img src="assets/imgs/testim/vector_quote.svg" alt="">
+                                        <img src="assets/imgs/testim/vector_quote.svg" alt="Quote icon">
                                     </div>
                                 </div>
                             </div>
@@ -434,20 +453,17 @@
                                         <div class="swiper-slide">
                                             <div class="item">
                                                 <div class="text">
-                                                    <h4>“Hubfolio studio ability to create a high quality UI is
-                                                        stands out. It’s something we placed a premium on. A studio
-                                                        with passionate, professional, fun and full creativity.
-                                                        Recommend!.”</h4>
+                                                    <h4>“XenSphere delivered exceptional results for our brand redesign. Their creative approach and attention to detail transformed our digital presence. Highly professional team!”</h4>
                                                 </div>
                                                 <div class="info d-flex align-items-center mt-40px pt-30px">
                                                     <div>
                                                         <div class="img-author">
-                                                            <img src="assets/imgs/testim/avatar1.jpg" alt="">
+                                                            <img src="assets/imgs/testim/avatar1.jpg" alt="Client testimonial">
                                                         </div>
                                                     </div>
                                                     <div class="info-text">
-                                                        <span>Bradley Gordon</span>
-                                                        <p>CEO & Founder, Archin Studio</p>
+                                                        <span>Our Client</span>
+                                                        <p>CEO & Founder</p>
                                                     </div>
                                                 </div>
                                             </div>
@@ -455,20 +471,17 @@
                                         <div class="swiper-slide">
                                             <div class="item">
                                                 <div class="text">
-                                                    <h4>“Hubfolio studio ability to create a high quality UI is
-                                                        stands out. It’s something we placed a premium on. A studio
-                                                        with passionate, professional, fun and full creativity.
-                                                        Recommend!.”</h4>
+                                                    <h4>"Working with XenSphere was a game-changer. Their web development expertise and strategic thinking helped us achieve our business goals. Outstanding service and results!"</h4>
                                                 </div>
                                                 <div class="info d-flex align-items-center mt-40px pt-30px">
                                                     <div>
                                                         <div class="img-author">
-                                                            <img src="assets/imgs/testim/avatar2.jpg" alt="">
+                                                            <img src="assets/imgs/testim/avatar2.jpg" alt="Client testimonial">
                                                         </div>
                                                     </div>
                                                     <div class="info-text">
-                                                        <span>Bradley Gordon</span>
-                                                        <p>CEO & Founder, Archin Studio</p>
+                                                        <span>Our Client</span>
+                                                        <p>CTO</p>
                                                     </div>
                                                 </div>
                                             </div>
@@ -476,20 +489,17 @@
                                         <div class="swiper-slide">
                                             <div class="item">
                                                 <div class="text">
-                                                    <h4>“Hubfolio studio ability to create a high quality UI is
-                                                        stands out. It’s something we placed a premium on. A studio
-                                                        with passionate, professional, fun and full creativity.
-                                                        Recommend!.”</h4>
+                                                    <h4>"XenSphere's digital marketing strategies significantly increased our online visibility and engagement. Their team is knowledgeable, responsive, and results-driven. Highly recommend!"</h4>
                                                 </div>
                                                 <div class="info d-flex align-items-center mt-40px pt-30px">
                                                     <div>
                                                         <div class="img-author">
-                                                            <img src="assets/imgs/testim/avatar3.jpg" alt="">
+                                                            <img src="assets/imgs/testim/avatar3.jpg" alt="Client testimonial">
                                                         </div>
                                                     </div>
                                                     <div class="info-text">
-                                                        <span>Bradley Gordon</span>
-                                                        <p>CEO & Founder, Archin Studio</p>
+                                                        <span>Our Client</span>
+                                                        <p>Marketing Director</p>
                                                     </div>
                                                 </div>
                                             </div>
@@ -514,35 +524,35 @@
                             <div class="col-lg col-md-4 col-6 md-mb30">
                                 <div class="item d-flex align-items-center justify-content-center">
                                     <div class="img">
-                                        <img src="assets/imgs/clients/1.svg" alt="">
+                                        <img src="assets/imgs/clients/1.svg" alt="Client logo">
                                     </div>
                                 </div>
                             </div>
                             <div class="col-lg col-md-4 col-6 md-mb30">
                                 <div class="item d-flex align-items-center justify-content-center">
                                     <div class="img">
-                                        <img src="assets/imgs/clients/2.svg" alt="">
+                                        <img src="assets/imgs/clients/2.svg" alt="Client logo">
                                     </div>
                                 </div>
                             </div>
                             <div class="col-lg col-md-4 col-6 md-mb30">
                                 <div class="item d-flex align-items-center justify-content-center">
                                     <div class="img">
-                                        <img src="assets/imgs/clients/3.svg" alt="">
+                                        <img src="assets/imgs/clients/3.svg" alt="Client logo">
                                     </div>
                                 </div>
                             </div>
                             <div class="col-lg col-md-4 col-6 sm-mb30">
                                 <div class="item d-flex align-items-center justify-content-center">
                                     <div class="img">
-                                        <img src="assets/imgs/clients/4.svg" alt="">
+                                        <img src="assets/imgs/clients/4.svg" alt="Client logo">
                                     </div>
                                 </div>
                             </div>
                             <div class="col-lg col-md-4 col-6">
                                 <div class="item d-flex align-items-center justify-content-center">
                                     <div class="img">
-                                        <img src="assets/imgs/clients/5.svg" alt="">
+                                        <img src="assets/imgs/clients/5.svg" alt="Client logo">
                                     </div>
                                 </div>
                             </div>
@@ -571,7 +581,7 @@
                                 <h2 class="fs-60"><span class="fw-200 play-text">We provide brilliant idea</span> to
                                     grow the
                                     startup & agency with your<span class="d-flex align-items-center">sharp brand.<a
-                                            href="#0" class="butn-arrow-circle fs-14 ml-15px">Get Started <span
+                                            href="contact-us.html" class="butn-arrow-circle fs-14 ml-15px">Get Started <span
                                                 class="icon"><i class="fa-solid fa-arrow-right"></i></span></a></span>
                                 </h2>
                             </div>
@@ -580,16 +590,14 @@
                             <div class="col-lg-9 offset-lg-3">
                                 <div class="row">
                                     <div class="col-md-5 pr-30px md-mb30">
-                                        <h2 class="fs-250">15 <span>M</span></h2>
-                                        <span>We helped to get companies with $15M+ funding</span>
+                                        <h2 class="fs-250">50 <span>+</span></h2>
+                                        <span>Successful projects delivered to satisfied clients</span>
                                     </div>
                                     <div class="col-lg-1 line-left border-color-transparent-white-light md-hide"></div>
                                     <div class="col-lg-6 d-flex v-align-between">
-                                        <p>Consumers today rely heavily on digital means to research products. We
-                                            research a brand of bldend engaging with it, according to the meanwhile, 51%
-                                            of consumers</p>
+                                        <p>At XenSphere, we understand that digital presence is crucial for business success. Our data-driven approach and creative expertise help brands connect with their audience and achieve measurable results.</p>
                                         <span>
-                                            <img src="assets/imgs/lg-arrow-top.svg" alt="">
+                                            <img src="assets/imgs/lg-arrow-top.svg" alt="Arrow icon">
                                         </span>
                                     </div>
                                 </div>
@@ -599,21 +607,21 @@
                             <div class="col-lg-3">
                                 <div
                                     class="number-clean pb-30px line-bottom border-color-transparent-white-light md-mb50">
-                                    <h2 class="fs-100">86+</h2>
-                                    <span class="opacity-6">Projects Done</span>
+                                    <h2 class="fs-100">50+</h2>
+                                    <span class="opacity-6">Projects Completed</span>
                                 </div>
                             </div>
                             <div class="col-lg-3 offset-lg-1">
                                 <div
                                     class="number-clean pb-30px line-bottom border-color-transparent-white-light md-mb50">
-                                    <h2 class="fs-100">98%</h2>
-                                    <span class="opacity-6">Successful Rating</span>
+                                    <h2 class="fs-100">100%</h2>
+                                    <span class="opacity-6">Client Satisfaction</span>
                                 </div>
                             </div>
                             <div class="col-lg-4 offset-lg-1">
                                 <div class="number-clean pb-30px line-bottom border-color-transparent-white-light">
-                                    <h2 class="fs-100">223m</h2>
-                                    <span class="opacity-6">Growth Net Worth</span>
+                                    <h2 class="fs-100">5+</h2>
+                                    <span class="opacity-6">Years of Experience</span>
                                 </div>
                             </div>
                         </div>
@@ -626,7 +634,7 @@
 
                 <!-- ==================== Start intro ==================== -->
 
-                <section class="intro-style3 bg-img border-radius-30px" data-background="assets/imgs/intro/14.png"
+                <section class="intro-style3 bg-img border-radius-30px" data-background="assets/imgs/intro/17.png"
                     data-overlay-dark="4">
                     <div class="container mt-80px">
                         <div class="row">
@@ -638,9 +646,8 @@
                                             d="M99 74.5858L76 97.5858V25V24H75H2.41421L25.4142 1H99V25V74.5858ZM30.1193 51L1 80.1193V51H30.1193ZM49 99H20.3031L49 70.3032V99Z"
                                             stroke="white" stroke-width="2"></path>
                                     </svg>
-                                    <h2 class="fs-60 fw-600 mt-30px">Whether it's crafting <span
-                                            class="d-inline play-text">a visually stunning brand identity</span>, the
-                                        creative design</h2>
+                                    <h2 class="fs-60 fw-600 mt-30px">We craft <span
+                                            class="d-inline play-text">innovative digital solutions</span> that transform businesses and elevate brands</h2>
                                 </div>
                             </div>
                         </div>
@@ -658,8 +665,7 @@
                         <div class="row justify-content-center">
                             <div class="col-lg-8">
                                 <div class="sec-head text-align-center mb-80px">
-                                    <h2>Let’s Make <span class="opacity-7 d-inline">Something <br> Extraordinary</span>
-                                        Together</h2>
+                                    <h2>Meet Our <span class="opacity-7 d-inline">Talented <br> Team</span></h2>
                                 </div>
                             </div>
                         </div>
@@ -667,7 +673,7 @@
                             <div class="d-flex">
                                 <div>
                                     <div class="img fit-img">
-                                        <img src="assets/imgs/team/1.png" alt="">
+                                        <img src="assets/imgs/team/1.png" alt="Jurgen Klopp - CEO Founder">
                                     </div>
                                 </div>
                                 <div class="cont">
@@ -676,16 +682,16 @@
                                 </div>
                                 <div class="ml-auto">
                                     <div class="social-icon">
-                                        <a href="#0">
+                                        <a href="https://twitter.com/xensphere" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
                                             <i class="fa-brands fa-x-twitter"></i>
                                         </a>
-                                        <a href="#0">
+                                        <a href="https://instagram.com/xensphere" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
                                             <i class="fa-brands fa-instagram"></i>
                                         </a>
-                                        <a href="#0">
+                                        <a href="https://dribbble.com/xensphere" aria-label="Dribbble" target="_blank" rel="noopener noreferrer">
                                             <i class="fa-brands fa-dribbble"></i>
                                         </a>
-                                        <a href="#0">
+                                        <a href="https://behance.net/xensphere" aria-label="Behance" target="_blank" rel="noopener noreferrer">
                                             <i class="fa-brands fa-behance"></i>
                                         </a>
                                     </div>
@@ -696,7 +702,7 @@
                             <div class="d-flex">
                                 <div>
                                     <div class="img fit-img">
-                                        <img src="assets/imgs/team/2.png" alt="">
+                                        <img src="assets/imgs/team/2.png" alt="Rahat Chowhury - CTO & Product Management">
                                     </div>
                                 </div>
                                 <div class="cont">
@@ -705,10 +711,10 @@
                                 </div>
                                 <div class="ml-auto">
                                     <div class="social-icon">
-                                        <a href="#0">
+                                        <a href="https://twitter.com/xensphere" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
                                             <i class="fa-brands fa-x-twitter"></i>
                                         </a>
-                                        <a href="#0">
+                                        <a href="https://instagram.com/xensphere" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
                                             <i class="fa-brands fa-instagram"></i>
                                         </a>
                                     </div>
@@ -719,7 +725,7 @@
                             <div class="d-flex">
                                 <div>
                                     <div class="img fit-img">
-                                        <img src="assets/imgs/team/3.png" alt="">
+                                        <img src="assets/imgs/team/3.png" alt="Luke Van de Berg - Marketing Director">
                                     </div>
                                 </div>
                                 <div class="cont">
@@ -728,13 +734,13 @@
                                 </div>
                                 <div class="ml-auto">
                                     <div class="social-icon">
-                                        <a href="#0">
+                                        <a href="https://twitter.com/xensphere" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
                                             <i class="fa-brands fa-x-twitter"></i>
                                         </a>
-                                        <a href="#0">
+                                        <a href="https://dribbble.com/xensphere" aria-label="Dribbble" target="_blank" rel="noopener noreferrer">
                                             <i class="fa-brands fa-dribbble"></i>
                                         </a>
-                                        <a href="#0">
+                                        <a href="https://behance.net/xensphere" aria-label="Behance" target="_blank" rel="noopener noreferrer">
                                             <i class="fa-brands fa-behance"></i>
                                         </a>
                                     </div>
@@ -745,7 +751,7 @@
                             <div class="d-flex">
                                 <div>
                                     <div class="img fit-img">
-                                        <img src="assets/imgs/team/4.png" alt="">
+                                        <img src="assets/imgs/team/4.png" alt="Logan Dang - Creative Director">
                                     </div>
                                 </div>
                                 <div class="cont">
@@ -754,13 +760,13 @@
                                 </div>
                                 <div class="ml-auto">
                                     <div class="social-icon">
-                                        <a href="#0">
+                                        <a href="https://instagram.com/xensphere" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
                                             <i class="fa-brands fa-instagram"></i>
                                         </a>
-                                        <a href="#0">
+                                        <a href="https://dribbble.com/xensphere" aria-label="Dribbble" target="_blank" rel="noopener noreferrer">
                                             <i class="fa-brands fa-dribbble"></i>
                                         </a>
-                                        <a href="#0">
+                                        <a href="https://behance.net/xensphere" aria-label="Behance" target="_blank" rel="noopener noreferrer">
                                             <i class="fa-brands fa-behance"></i>
                                         </a>
                                     </div>
@@ -782,7 +788,7 @@
                             <div class="col-lg-6">
                                 <div class="sec-head-modern">
                                     <h2 class="fs-60">Learn our recent <span class="d-flex align-items-center">journal
-                                            <a href="#0" class="butn-arrow-circle fs-14 ml-15px">Explore all posts <span
+                                            <a href="blog.html" class="butn-arrow-circle fs-14 ml-15px">Explore all posts <span
                                                     class="icon"><i
                                                         class="fa-solid fa-arrow-right"></i></span></a></span></h2>
                                 </div>
@@ -793,13 +799,13 @@
                                 <div class="swiper-slide">
                                     <div class="item">
                                         <div class="fit-img h-350px border-radius-15px o-hidden">
-                                            <img src="assets/imgs/blog/1.png" alt="">
-                                            <a href="#0" class="date">
+                                            <img src="assets/imgs/blog/1.png" alt="Digital Marketing strategies blog post">
+                                            <a href="blog-details.html" class="date">
                                                 <div class="d-flex align-items-center justify-content-center">
                                                     <span><i>29</i> AUG</span>
                                                 </div>
                                             </a>
-                                            <a href="#0" class="icon">
+                                            <a href="blog-details.html" class="icon" aria-label="Read more">
                                                 <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28.5 28.5">
                                                         <path
                                                             d="M29.25.75V22.09H26.89V4.77L2.4,29.25.75,27.52,25.16,3.11H7.84V.75Z"
@@ -823,13 +829,13 @@
                                 <div class="swiper-slide">
                                     <div class="item">
                                         <div class="fit-img h-350px border-radius-15px o-hidden">
-                                            <img src="assets/imgs/blog/2.png" alt="">
-                                            <a href="#0" class="date">
+                                            <img src="assets/imgs/blog/2.png" alt="Creative agency decoration blog post">
+                                            <a href="blog-details.html" class="date">
                                                 <div class="d-flex align-items-center justify-content-center">
                                                     <span><i>29</i> AUG</span>
                                                 </div>
                                             </a>
-                                            <a href="#0" class="icon">
+                                            <a href="blog-details.html" class="icon" aria-label="Read more">
                                                 <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28.5 28.5">
                                                         <path
                                                             d="M29.25.75V22.09H26.89V4.77L2.4,29.25.75,27.52,25.16,3.11H7.84V.75Z"
@@ -843,7 +849,7 @@
                                                     <span class="opacity-6">Design</span>
                                                 </div>
                                                 <div>
-                                                    <span class="fs-14 opacity-6">By : Ethan Richards</span>
+                                                    <span class="fs-14 opacity-6">By : Michael Chen</span>
                                                 </div>
                                             </div>
                                             <h6>How to furnish and decorate a creative agency</h6>
@@ -853,13 +859,13 @@
                                 <div class="swiper-slide">
                                     <div class="item">
                                         <div class="fit-img h-350px border-radius-15px o-hidden">
-                                            <img src="assets/imgs/blog/3.png" alt="">
-                                            <a href="#0" class="date">
+                                            <img src="assets/imgs/blog/3.png" alt="UI/UX design trends blog post">
+                                            <a href="blog-details.html" class="date">
                                                 <div class="d-flex align-items-center justify-content-center">
-                                                    <span><i>29</i> AUG</span>
+                                                    <span><i>15</i> SEP</span>
                                                 </div>
                                             </a>
-                                            <a href="#0" class="icon">
+                                            <a href="blog-details.html" class="icon" aria-label="Read more">
                                                 <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28.5 28.5">
                                                         <path
                                                             d="M29.25.75V22.09H26.89V4.77L2.4,29.25.75,27.52,25.16,3.11H7.84V.75Z"
@@ -873,23 +879,23 @@
                                                     <span class="opacity-6">Design</span>
                                                 </div>
                                                 <div>
-                                                    <span class="fs-14 opacity-6">By : Ethan Richards</span>
+                                                    <span class="fs-14 opacity-6">By : Sarah Johnson</span>
                                                 </div>
                                             </div>
-                                            <h6>The top Digital Marketing strategies for business growth</h6>
+                                            <h6>Latest UI/UX design trends for modern web applications</h6>
                                         </div>
                                     </div>
                                 </div>
                                 <div class="swiper-slide">
                                     <div class="item">
                                         <div class="fit-img h-350px border-radius-15px o-hidden">
-                                            <img src="assets/imgs/blog/4.png" alt="">
-                                            <a href="#0" class="date">
+                                            <img src="assets/imgs/blog/4.png" alt="Social media marketing blog post">
+                                            <a href="blog-details.html" class="date">
                                                 <div class="d-flex align-items-center justify-content-center">
                                                     <span><i>29</i> AUG</span>
                                                 </div>
                                             </a>
-                                            <a href="#0" class="icon">
+                                            <a href="blog-details.html" class="icon" aria-label="Read more">
                                                 <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28.5 28.5">
                                                         <path
                                                             d="M29.25.75V22.09H26.89V4.77L2.4,29.25.75,27.52,25.16,3.11H7.84V.75Z"
@@ -903,7 +909,7 @@
                                                     <span class="opacity-6">Design</span>
                                                 </div>
                                                 <div>
-                                                    <span class="fs-14 opacity-6">By : Ethan Richards</span>
+                                                    <span class="fs-14 opacity-6">By : Emma Wilson</span>
                                                 </div>
                                             </div>
                                             <h6>Simple tips for effective social media marketing</h6>
@@ -967,46 +973,40 @@
                                 </div>
                             </div>
                         </div>
-                        <a href="#0" class="butn-call">
-                            <img src="assets/imgs/arrow-top-right-dark.svg" alt="" class="w-50px">
+                        <a href="contact-us.html" class="butn-call" aria-label="Contact us">
+                            <img src="assets/imgs/arrow-top-right-dark.svg" alt="Arrow icon" class="w-50px">
                         </a>
                     </div>
                     <div class="container mt-90px footer-area">
                         <div class="row">
-
                             <div class="container mt-80px">
                                 <div class="row" style="display: flex; align-items: flex-start;">
-
                                     <div class="col-lg-6 col-md-6 md-mb50 footer-split">
-                                        <a class="logo w-100px mb-40px d-block" href="#"
+                                        <a class="logo w-100px mb-40px d-block" href="index.html"
                                             style="margin-bottom: 20px !important;">
-                                            <img src="assets/imgs/ui-logo-light.svg" alt="logo">
+                                            <img src="assets/imgs/ui-logo-light.svg" alt="XenSphere logo">
                                         </a>
 
                                         <p class="fs-14 mb-30px agency-description"
                                             style="line-height: 1.5; margin-bottom: 25px !important; color: #cccccc;">
-                                            We are a leading creative digital agency focused on delivering cutting-edge
+                                            XenSphere is a leading creative digital agency focused on delivering cutting-edge
                                             solutions in branding, web, and product design.
                                         </p>
 
                                         <div class="social-icon-circle" style="margin-top: 20px;">
-                
-                                            <a href="https://facebook.com/YourAgencyPage"
+                                            <a href="https://facebook.com/xensphere" aria-label="Facebook" target="_blank" rel="noopener noreferrer"
                                                 style="color: #cccccc; margin-right: 10px;">
                                                 <i class="fab fa-facebook-f"></i>
                                             </a>
-
-                                            <a href="https://instagram.com/YourAgencyProfile"
+                                            <a href="https://instagram.com/xensphere" aria-label="Instagram" target="_blank" rel="noopener noreferrer"
                                                 style="color: #cccccc; margin-right: 10px;">
                                                 <i class="fab fa-instagram"></i>
                                             </a>
-
-                                            <a href="https://linkedin.com/company/YourAgencyName"
+                                            <a href="https://linkedin.com/company/xensphere" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"
                                                 style="color: #cccccc; margin-right: 10px;">
                                                 <i class="fab fa-linkedin-in"></i>
                                             </a>
-
-                                            <a href="https://youtube.com/YourAgencyChannel"
+                                            <a href="https://youtube.com/@xensphere" aria-label="YouTube" target="_blank" rel="noopener noreferrer"
                                                 style="color: #cccccc; margin-right: 10px;">
                                                 <i class="fab fa-youtube"></i>
                                             </a>
@@ -1016,13 +1016,14 @@
                                         <div class="item">
                                             <div class="d-flex align-items-start justify-content-between">
                                                 <div class="mr-30px">
-                                                    <h6 class="mb-30px" style="color: #ffffff; margin-bottom: 10px;">Boston, MA
+                                                    <h6 class="mb-30px" style="color: #ffffff; margin-bottom: 10px;">Lahore, Pakistan
                                                     </h6>
-                                                    <p class="fs-14 mb-5px" style="color: #cccccc; margin-bottom: 7px;">49
-                                                        Brimmer St, Boston, MA 02108</p>
                                                     <p class="fs-14 mb-5px" style="color: #cccccc; margin-bottom: 7px;">
-                                                        hello@archin.co</p>
-                                                    <p class="fs-14" style="color: #cccccc;">(054) 3256 78 87</p>
+                                                        Hamdard Chowk, Lahore</p>
+                                                    <p class="fs-14 mb-5px" style="color: #cccccc; margin-bottom: 7px;">
+                                                        <a href="mailto:hello@xensphere.com" style="color: #cccccc; text-decoration: none;">hello@xensphere.com</a></p>
+                                                    <p class="fs-14" style="color: #cccccc;">
+                                                        <a href="tel:+923393009400" style="color: #cccccc; text-decoration: none;">033-9300-9400</a></p>
                                                 </div>
                                                 <div class="text-align-right footer-cta">
                                                     <p class="fs-14 mb-0" style="color:#cccccc; margin:0;">Need help?</p>
@@ -1035,28 +1036,27 @@
                                     </div>
                                 </div>
 
-
-
                                 <div class="row mt-80px">
                                     <div class="col-md-6">
-                                        <p class="fs-14" style="color: #cccccc;">© 2025 Xensphere Agency. All Right
-                                            Reserved</p>
+                                        <p class="fs-14" style="color: #cccccc;">© <span id="current-year">2025</span> XenSphere. All Rights Reserved</p>
                                     </div>
                                     <div class="col-md-6 d-flex justify-content-end">
                                         <div class="fs-14">
-                                            <a href="#0" class="mr-30px"
+                                            <a href="index.html" class="mr-30px"
                                                 style="color: #cccccc; margin-right: 30px;">Home</a>
-                                            <a href="#0" class="mr-30px"
+                                            <a href="about-us.html" class="mr-30px"
                                                 style="color: #cccccc; margin-right: 30px;">Studio</a>
-                                            <a href="#0" class="mr-30px"
+                                            <a href="work-grid2.html" class="mr-30px"
                                                 style="color: #cccccc; margin-right: 30px;">Works</a>
-                                            <a href="#0" class="mr-30px"
+                                            <a href="blog.html" class="mr-30px"
                                                 style="color: #cccccc; margin-right: 30px;">News</a>
-                                            <a href="#0" class="mr-30px" style="color: #cccccc;">Contact</a>
+                                            <a href="contact-us.html" class="mr-30px" style="color: #cccccc;">Contact</a>
                                         </div>
                                     </div>
                                 </div>
                             </div>
+                        </div>
+                    </div>
                 </footer>
 
                 <!-- ==================== End Footer ==================== -->
@@ -1092,8 +1092,9 @@
     <!-- custom scripts -->
     <script src="assets/js/scripts.js"></script>
 
-
     <script>
+
+        // GSAP Animation
         gsap.fromTo(".hero-style1 .wrapper-imgs .fit-img",
             {
                 y: 0,

@@ -399,7 +399,7 @@ $(function () {
 
     $(function () {
         var width = $(window).width();
-        if (width > 991) {
+        if (width > 991 && $(".services-style4 .sec-head").length > 0) {
 
             "use strict";
 
@@ -455,43 +455,47 @@ $(function () {
    ============================================================================= */
 
     $(function () {
-        gsap.utils
-            .toArray(".portfolio-style2 .portfolio-slider .item")
-            .forEach((item) => {
-                const tl = gsap.timeline({
-                    scrollTrigger: {
-                        trigger: item,
-                        start: "top bottom",
-                        end: "bottom+=150% center",
-                        scrub: true,
-                    },
-                });
+        if ($(".portfolio-style2 .portfolio-slider .item").length > 0) {
+            gsap.utils
+                .toArray(".portfolio-style2 .portfolio-slider .item")
+                .forEach((item) => {
+                    const tl = gsap.timeline({
+                        scrollTrigger: {
+                            trigger: item,
+                            start: "top bottom",
+                            end: "bottom+=150% center",
+                            scrub: true,
+                        },
+                    });
 
-                tl.from(item, {
-                    translateY: "0",
-                    rotateX: "-50deg",
-                    scale: 0.9,
-                    // ease: "power1.inOut"
-                    ease: "linear",
-                })
-                    .to(item, {
+                    tl.from(item, {
                         translateY: "0",
-                        rotateX: "50deg",
+                        rotateX: "-50deg",
                         scale: 0.9,
                         // ease: "power1.inOut"
                         ease: "linear",
-                    });
-            });
+                    })
+                        .to(item, {
+                            translateY: "0",
+                            rotateX: "50deg",
+                            scale: 0.9,
+                            // ease: "power1.inOut"
+                            ease: "linear",
+                        });
+                });
+        }
 
-        let a = gsap.timeline({
-            scrollTrigger: {
-                trigger: ".portfolio-style2",
-                start: "top top",
-                end: "bottom bottom",
-                scrub: true,
-                pin: ".portfolio-style2 .lg-title",
-            },
-        });
+        if ($(".portfolio-style2").length > 0 && $(".portfolio-style2 .lg-title").length > 0) {
+            let a = gsap.timeline({
+                scrollTrigger: {
+                    trigger: ".portfolio-style2",
+                    start: "top top",
+                    end: "bottom bottom",
+                    scrub: true,
+                    pin: ".portfolio-style2 .lg-title",
+                },
+            });
+        }
     });
 
 
@@ -522,21 +526,23 @@ $(function () {
    ------------------------------  Works Fixed head   ------------------------------
    ============================================================================= */
 
-    let a = gsap.timeline({
-        scrollTrigger: {
-            trigger: ".fix-title-sec",
-            start: "top center",
-            end: "bottom bottom",
-            scrub: true,
-            pin: ".fix-title-sec .sec-head-crev",
-        },
-    })
+    if ($(".fix-title-sec").length > 0 && $(".fix-title-sec .sec-head-crev").length > 0) {
+        let a = gsap.timeline({
+            scrollTrigger: {
+                trigger: ".fix-title-sec",
+                start: "top center",
+                end: "bottom bottom",
+                scrub: true,
+                pin: ".fix-title-sec .sec-head-crev",
+            },
+        })
 
-        .to(".fix-title-sec .sec-head-crev", {
-            scale: 1.3,
-            opacity: 0,
-            ease: 'Linear.easeNone'
-        });
+            .to(".fix-title-sec .sec-head-crev", {
+                scale: 1.3,
+                opacity: 0,
+                ease: 'Linear.easeNone'
+            });
+    }
 
     /* =============================================================================
     -----------------------------------  Tabs  -------------------------------------

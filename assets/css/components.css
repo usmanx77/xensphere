@@ -1,0 +1,50 @@
+/**
+ * Shared Component Styles
+ * Consolidated styles for navbar and footer components
+ * This eliminates duplicate styles across multiple HTML files
+ */
+
+/* Footer responsive tweaks */
+.footer-split { 
+    padding-right: 30px; 
+}
+
+.footer-split-right { 
+    padding-left: 20px; 
+}
+
+.footer-cta { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+}
+
+@media (max-width: 991.98px) {
+    .footer-split,
+    .footer-split-right {
+        padding-left: 0;
+        padding-right: 0;
+        margin-top: 20px;
+    }
+    .footer-cta {
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .footer-cta .text { 
+        white-space: nowrap; 
+    }
+    .footer-cta a.butn { 
+        padding: 10px 16px; 
+    }
+}
+
+/* Component placeholder styles (hidden by default) */
+#navbar-placeholder,
+#footer-placeholder {
+    display: none;
+}
+
